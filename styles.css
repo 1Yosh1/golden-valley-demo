@@ -314,8 +314,9 @@ dt {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(6, 14, 10, 0.72) 0%, rgba(6, 14, 10, 0.34) 44%, rgba(6, 14, 10, 0.88) 88%, #060e0a 100%),
-    radial-gradient(circle at 22% 26%, rgba(15, 61, 40, 0.42), transparent 55%);
+    linear-gradient(180deg, rgba(6, 14, 10, 0.76) 0%, rgba(6, 14, 10, 0.36) 46%, rgba(6, 14, 10, 0.92) 88%, #060e0a 100%),
+    radial-gradient(circle at 20% 25%, rgba(15, 61, 40, 0.45), transparent 55%),
+    radial-gradient(circle at 82% 28%, rgba(6, 14, 10, 0.55), transparent 46%);
 }
 
 .hero-stage {
@@ -392,7 +393,8 @@ dt {
 .hero-side-note p {
   font-size: 18px;
   line-height: 1.5;
-  color: #e4ede8;
+  color: #f1f6f3;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
   margin-bottom: 22px;
 }
 
@@ -1282,24 +1284,24 @@ dt {
 
 .reveal-up {
   opacity: 0;
-  transform: translateY(16px);
-  animation: fadeLift 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform: translateY(14px);
+  animation: fadeLift 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 .hero-top-row .reveal-up {
-  animation-delay: 220ms;
+  animation-delay: 140ms;
 }
 
 .hero-bottom-deck .reveal-up:nth-child(1) {
-  animation-delay: 320ms;
+  animation-delay: 200ms;
 }
 
 .hero-bottom-deck .reveal-up:nth-child(2) {
-  animation-delay: 400ms;
+  animation-delay: 250ms;
 }
 
 .hero-bottom-deck .reveal-up:nth-child(3) {
-  animation-delay: 480ms;
+  animation-delay: 300ms;
 }
 
 @keyframes fadeLift {
