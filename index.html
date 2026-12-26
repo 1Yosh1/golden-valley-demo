@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Valley Holdings — Mobile Gullit Micro-Retail &amp; Cargo Fleet</title>
+  <meta name="description" content="Golden Valley Holdings builds and locally assembles standardized CKD cargo vending cycles, flat-pack push-carts, and detachable retail trailers in Addis Ababa, Ethiopia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Golden Valley Holdings home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#0D3B26" />
+          <circle cx="18" cy="18" r="10.5" stroke="#C89216" stroke-width="1.75" />
+          <path d="M12 20.5L18 11.5L24 20.5" stroke="#FAFAF7" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M14.5 23.5H21.5" stroke="#C89216" stroke-width="1.75" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Golden Valley Holdings</span>
+          <span class="brand-sub">Mobile Gullit Program</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#fleet">Fleet models</a>
+        <a href="#assembly">Local assembly</a>
+        <a href="#specs">Engineering specs</a>
+        <a href="#contact" class="nav-cta">Partner with us</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#fleet">Fleet models</a>
+      <a href="#assembly">Local assembly</a>
+      <a href="#specs">Engineering specs</a>
+      <a href="#contact" class="mobile-nav-cta">Partner with us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Mobile retail fleets built for Addis Ababa's streets.</h1>
+          <p class="hero-lead">
+            Golden Valley Holdings designs and locally assembles standardized cargo vending cycles, flat-pack push-carts, and detachable retail trailers under the Mobile Gullit program. Built from virgin carbon steel for steep highland roads and rapid youth enterprise deployment.
+          </p>
+          <div class="hero-actions">
+            <a href="#fleet" class="btn btn-primary">
+              <span>Explore the three models</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Request partnership brief</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-image-frame">
+            <img src="assets/hero-mobile-gullit.jpg" alt="Golden Valley Mobile Gullit green and gold cargo vending tricycle operating on a sunlit boulevard in Addis Ababa" width="1280" height="800" />
+          </div>
+          <figcaption class="hero-caption">
+            <span>Mobile Gullit standardized vending unit</span>
+            <span>Bole, Addis Ababa</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <dl class="ledger-strip" aria-label="Program rollout scale">
+          <div class="ledger-item">
+            <dt>Phase 1 pilot rollout</dt>
+            <dd>2,500 units</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Annual scale capacity</dt>
+            <dd>120,000 / yr</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Local CKD assembly time</dt>
+            <dd>Under 25 min</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Assembly operations hub</dt>
+            <dd>Bole, Addis Ababa</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="fleet" class="section fleet-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Three modular retail platforms</h2>
+          <p>Every Mobile Gullit unit ships as a complete Completely Knocked Down (CKD) turnkey kit with pre-drilled steel display racks, hardware, and a custom-fitted weatherproof Oxford canopy.</p>
+        </div>
+
+        <div class="model-tabs" role="tablist" aria-label="Mobile Gullit fleet models">
+          <button type="button" role="tab" id="tab-a" class="model-tab" aria-selected="false" aria-controls="panel-fleet" data-model="modelA">
+            <span class="tab-code">Model A</span>
+            <span class="tab-name">Flat-Pack Push-Cart Store</span>
+          </button>
+          <button type="button" role="tab" id="tab-b" class="model-tab is-active" aria-selected="true" aria-controls="panel-fleet" data-model="modelB">
+            <span class="tab-code">Model B</span>
+            <span class="tab-name">6-Speed Vending Cycle</span>
+          </button>
+          <button type="button" role="tab" id="tab-c" class="model-tab" aria-selected="false" aria-controls="panel-fleet" data-model="modelC">
+            <span class="tab-code">Model C</span>
+            <span class="tab-name">Detachable 2-Wheel Trailer</span>
+          </button>
+        </div>
+
+        <div id="panel-fleet" class="fleet-stage" role="tabpanel" aria-labelledby="tab-b">
+          <div class="stage-visual">
+            <img id="modelImage" src="assets/model-b-vending-cycle.jpg" alt="Model B 6-Speed Event and Vending Cycle studio view" width="1024" height="768" />
+          </div>
+
+          <div class="stage-details">
+            <div class="stage-title-row">
+              <h3 id="modelTitle">6-Speed Event &amp; Vending Cycle</h3>
+              <span id="modelTag" class="stage-badge">Rack and canopy included</span>
+            </div>
+            <p id="modelDesc" class="stage-desc">
+              Heavy-duty 26-inch cargo chassis built for Addis Ababa's steep gradients, paired with a pre-drilled bolt-on rear tubular steel retail display rack, multi-tier shelving, side pegboard, fold-out counter, and branded weatherproof canopy.
+            </p>
+
+            <dl class="spec-ledger" id="modelSpecs">
+              <div class="spec-row">
+                <dt>Phase 1 pilot / annual target</dt>
+                <dd id="specVolume">1,000 pilot / 50,000 per year</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Chassis &amp; drivetrain</dt>
+                <dd id="specDrive">36T x 14-34T 6-speed indexed, sealed cartridge BB, V-brakes</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Wheels &amp; payload rating</dt>
+                <dd id="specLoad">36H rims, 14G galvanized spokes, 80-120 kg retail load</dd>
+              </div>
+              <div class="spec-row">
+                <dt>40ft HQ CKD packing density</dt>
+                <dd id="specContainer">350-450 complete turnkey kits per container</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Best deployment fit</dt>
+                <dd id="specFit">Roaming corridor vending, events, neighborhood delivery and mobile kiosks</dd>
+              </div>
+            </dl>
+
+            <div class="stage-actions">
+              <a href="#contact" class="btn btn-primary" id="modelInquiryBtn">Inquire about Model B</a>
+              <a href="#matrix" class="text-link">
+                <span>Compare all three models</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14" />
+                  <path d="m18 13-6 6-6-6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div id="matrix" class="matrix-wrap">
+          <h3 class="matrix-heading">Side-by-side fleet comparison</h3>
+          <div class="table-scroll">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Model</th>
+                  <th scope="col">Configuration</th>
+                  <th scope="col">Phase 1 pilot</th>
+                  <th scope="col">Phase 2 annual</th>
+                  <th scope="col">40ft HQ load</th>
+                  <th scope="col">Key retail features</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Model A</strong></td>
+                  <td>Flat-pack push-cart (no rear wheels)</td>
+                  <td>1,000 units</td>
+                  <td>40,000 / yr</td>
+                  <td>500+ kits</td>
+                  <td>Rear handlebar, front swivel caster, fold-out side counters, multi-tier shelves, Oxford canopy</td>
+                </tr>
+                <tr>
+                  <td><strong>Model B</strong></td>
+                  <td>6-speed cargo vending cycle</td>
+                  <td>1,000 units</td>
+                  <td>50,000 / yr</td>
+                  <td>350-450 kits</td>
+                  <td>36T x 14-34T climbing gears, 80-120 kg load, bolt-on rear rack, pegboard, fold-out counter, canopy</td>
+                </tr>
+                <tr>
+                  <td><strong>Model C</strong></td>
+                  <td>Detachable 2-wheel trailer</td>
+                  <td>500 units</td>
+                  <td>30,000 / yr</td>
+                  <td>450-550 kits</td>
+                  <td>Universal bike tow hitch, 2 x 20-inch wheelsets, lockable lower box, 3-tier shelves, scalloped canopy</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="assembly" class="assembly-band">
+      <div class="container assembly-grid">
+        <div class="assembly-intro">
+          <h2>From container port to Bole assembly floor in four steps.</h2>
+          <p>
+            Importing completely built vending carts wastes container volume and raises landing costs. Golden Valley's high-density CKD model maximizes every 40ft high-cube container arriving via Djibouti and Modjo Dry Port while shifting final assembly value directly into local Ethiopian workshops.
+          </p>
+          <div class="assembly-highlight">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C89216" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span>Zero individual retail cartons. Nested export bundles cut freight per unit and simplify customs clearance.</span>
+          </div>
+        </div>
+
+        <ol class="process-steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <h3>Audited OEM CKD fabrication</h3>
+              <p>Frames, steel display panels, 6-speed drivetrains, and branded Oxford canopies are manufactured to ISO-9001 and ISO-4210 standards and wrapped in high-density foam and PP export bundles.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <h3>Pre-shipment verification</h3>
+              <p>Before container release, independent SGS or Bureau Veritas inspectors verify 1.2-1.4mm steel wall thickness, 360-degree CO2/MAG welds, canopy fitment, and exact kit counts.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <h3>Local assembly in Bole</h3>
+              <p>Containers transit Djibouti to Modjo Dry Port into our Addis Ababa assembly workspace, where technicians bolt pre-drilled turnkey units together in under 25 minutes.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <div>
+              <h3>Standardized street deployment</h3>
+              <p>Finished green-and-gold Mobile Gullit units equip youth micro-retailers with clean, lockable, weatherproof storefronts ready for municipal trade zones and neighborhood markets.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="specs" class="section specs-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for Ethiopian roads and daily commercial load</h2>
+          <p>Every specification in the Mobile Gullit program is engineered to eliminate premature frame fatigue, rust, and counterfeit component failure.</p>
+        </div>
+
+        <div class="specs-grid">
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M9 21V9" />
+              </svg>
+            </div>
+            <h3>Virgin high-tensile carbon steel</h3>
+            <p>100% brand-new 1.2-1.4mm steel tubing finished with electrostatic Green and Gold powder coating for long-term corrosion and scratch resistance.</p>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3>CO2 / MAG fixture-jig welding</h3>
+            <p>Continuous 360-degree fillet welds using 0.8mm ER70S-6 solid wire inside precision locking steel jigs on every structural joint, dropout, and tow hitch.</p>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2.5" />
+                <path d="M12 4v3" />
+                <path d="M12 17v3" />
+                <path d="M4 12h3" />
+                <path d="M17 12h3" />
+              </svg>
+            </div>
+            <h3>Highland 6-speed cargo gearing</h3>
+            <p>Wide-range 36T front chainring paired with a 14-34T indexed rear freewheel (Shimano Tourney TZ, SunRun, or LTWOO class) tuned for loaded uphill riding.</p>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12a10 10 0 0 1 20 0Z" />
+                <path d="M12 12v8a2 2 0 0 0 4 0" />
+              </svg>
+            </div>
+            <h3>Weatherproof Oxford canopies</h3>
+            <p>Heavy-duty UV-stabilized waterproof branded Oxford fabric canopies with reinforced corner stitching and tie-downs for sun and rainy-season protection.</p>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Zero refurbished parts policy</h3>
+            <p>Strictly brand-new virgin steel, fresh butyl tires and inner tubes, 36H heavy rims, and 14G galvanized spokes with sealed Golden Sample verification.</p>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+            </div>
+            <h3>ISO-9001, ISO-4210 &amp; SGS PSI</h3>
+            <p>Every production batch passes third-party SGS or Bureau Veritas pre-shipment inspection before shipment release to Djibouti and Modjo Dry Port.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Partner with Golden Valley Holdings</h2>
+          <p>
+            We collaborate with municipal bureaus, youth enterprise agencies, institutional buyers, and audited international OEM manufacturers to scale clean mobile commerce across Ethiopia.
+          </p>
+
+          <dl class="contact-ledger">
+            <div>
+              <dt>Headquarters &amp; Assembly</dt>
+              <dd>Bole Sub-City, Addis Ababa, Ethiopia</dd>
+            </div>
+            <div>
+              <dt>Executive Office</dt>
+              <dd>Andualem Kidane, Founder &amp; CEO</dd>
+            </div>
+            <div>
+              <dt>Direct Telephone &amp; WhatsApp</dt>
+              <dd><a href="tel:+251929398040">+251 929 398 040</a></dd>
+            </div>
+            <div>
+              <dt>Project Operations Desk</dt>
+              <dd><a href="tel:+251992025183">+251 992 025 183</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm">
+          <h3>Send a program inquiry</h3>
+          <div class="field-group">
+            <label for="inqName">Full name</label>
+            <input id="inqName" name="name" type="text" required placeholder="Abebe Kebede" />
+          </div>
+
+          <div class="field-row">
+            <div class="field-group">
+              <label for="inqOrg">Organization</label>
+              <input id="inqOrg" name="org" type="text" placeholder="Bureau, NGO, or company" />
+            </div>
+            <div class="field-group">
+              <label for="inqTopic">Inquiry type</label>
+              <select id="inqTopic" name="topic">
+                <option value="Municipal / Bureau Partnership">Municipal / bureau partnership</option>
+                <option value="Fleet & Institutional Order">Fleet &amp; institutional order</option>
+                <option value="Youth Micro-Retail Program">Youth micro-retail program</option>
+                <option value="OEM / CKD Manufacturing">OEM / CKD manufacturing</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="inqNotes">Project details or estimated units</label>
+            <textarea id="inqNotes" name="notes" rows="3" placeholder="Tell us which models (A, B, or C) and timeline you are planning for."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Open WhatsApp message</button>
+            <button type="button" class="btn btn-secondary" id="copyBtn">Copy summary</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Golden Valley Holdings. Bole, Addis Ababa, Ethiopia.</p>
+      <p class="demo-note">Concept web preview prepared for Golden Valley Holdings</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
