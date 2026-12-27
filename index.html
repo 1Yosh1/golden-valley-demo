@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Golden Valley Holdings — Innovating Ethiopia's Future</title>
-  <meta name="description" content="Golden Valley Holdings is an Ethiopian multi-sector enterprise spanning industrial mobility and local CKD assembly (Mobile Gullit), integrated agro-industry in Hawassa and Addis Ababa, and international business technology." />
+  <title>Building Ethiopia's Silicon Valley — Golden Valley Holdings</title>
+  <meta name="description" content="Golden Valley Holdings connects 10 ventures across finance, agro-industry, mobile retail, logistics, executive education, and media to build Ethiopia's Silicon Valley." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@85..125,500..800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@85..125,500..800&family=Inter+Tight:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -27,16 +27,18 @@
 
       <nav class="nav-pill" id="navPill" aria-label="Primary navigation">
         <span class="nav-slider" id="navSlider" aria-hidden="true"></span>
-        <a href="#manifesto" class="nav-link is-active">Overview</a>
-        <a href="#ventures" class="nav-link">Ventures</a>
-        <a href="#fleet" class="nav-link">Mobile Gullit</a>
-        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="#network" class="nav-link is-active" data-i18n="nav_network">Network</a>
+        <a href="#ecosystem" class="nav-link" data-i18n="nav_ecosystem">Ecosystem</a>
+        <a href="#fleet" class="nav-link" data-i18n="nav_fleet">Mobile Gullit</a>
+        <a href="#academy" class="nav-link" data-i18n="nav_academy">Academy</a>
+        <a href="#roadmap" class="nav-link" data-i18n="nav_roadmap">Roadmap</a>
+        <a href="#media" class="nav-link" data-i18n="nav_media">Media</a>
       </nav>
 
       <div class="chrome-right">
-        <span class="chrome-location">Addis Ababa / Hawassa</span>
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language between English and Amharic">አማ</button>
         <a href="#contact" class="btn-contact">
-          <span>Partner with us</span>
+          <span data-i18n="nav_contact">Contact</span>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7" />
             <path d="M8 7h9v9" />
@@ -52,11 +54,13 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#manifesto">Overview</a>
-      <a href="#ventures">Ventures</a>
-      <a href="#fleet">Mobile Gullit</a>
-      <a href="#leadership">Leadership</a>
-      <a href="#contact" class="drawer-cta">Partner with us</a>
+      <a href="#network" data-i18n="nav_network">Network</a>
+      <a href="#ecosystem" data-i18n="nav_ecosystem">Ecosystem</a>
+      <a href="#fleet" data-i18n="nav_fleet">Mobile Gullit</a>
+      <a href="#academy" data-i18n="nav_academy">Academy</a>
+      <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
+      <a href="#media" data-i18n="nav_media">Media</a>
+      <a href="#contact" class="drawer-cta" data-i18n="nav_contact">Contact</a>
     </div>
   </header>
 
@@ -78,36 +82,52 @@
               <span class="title-mask"><span class="title-line">VALLEY</span></span>
             </h1>
             <div class="title-meta reveal-up">
-              <span class="title-tag">Holdings Ethiopia</span>
-              <span class="title-year">(2026)</span>
+              <span class="title-tag" data-i18n="hero_tagline">Building Ethiopia's Silicon Valley</span>
+              <span class="title-motto">እኛ እንሆናለን !</span>
             </div>
           </div>
 
           <div class="hero-side-note reveal-up">
-            <p>
-              Building industrial assembly hubs, integrated agro-value chains, and youth micro-retail networks across Ethiopia.
+            <p data-i18n="hero_lead">
+              Golden Valley Holdings connects 10 ventures across finance, agro-industry, commerce, logistics, executive education, and media to build a self-reliant Ethiopian business ecosystem.
             </p>
             <div class="hero-cta-row">
-              <a href="#ventures" class="btn-solid-gold">
-                <span>Explore ventures</span>
+              <a href="#ecosystem" class="btn-solid-gold">
+                <span data-i18n="hero_cta_primary">Explore our ecosystem</span>
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14" />
                   <path d="m13 6 6 6-6 6" />
                 </svg>
               </a>
-              <a href="#fleet" class="btn-ghost-light">Mobile Gullit specs</a>
+              <a href="#academy" class="btn-ghost-light" data-i18n="hero_cta_secondary">Executive advisory</a>
             </div>
           </div>
         </div>
 
         <div class="hero-bottom-deck">
-          <!-- Left Stats Frame (inspired by Orvante hero stats block) -->
+          <!-- Left Stats Deck (4 official Golden Valley KPIs from goldenvalleyplc.com) -->
           <div class="hero-stats-frame reveal-up">
             <div class="stat-tile stat-tile-dark">
-              <div class="stat-figure" data-count="500" data-suffix="K+">500K+</div>
-              <div class="stat-label">Target annual mobility and micro-retail rollout across Ethiopia</div>
+              <div class="kpi-mini-grid">
+                <div>
+                  <div class="stat-figure" data-count="2023" data-raw="true">2023</div>
+                  <div class="kpi-sub" data-i18n="kpi_est">Established</div>
+                </div>
+                <div>
+                  <div class="stat-figure" data-count="10">10</div>
+                  <div class="kpi-sub" data-i18n="kpi_ventures">Ecosystem ventures</div>
+                </div>
+                <div>
+                  <div class="stat-figure" data-count="15" data-suffix="+">15+</div>
+                  <div class="kpi-sub" data-i18n="kpi_team">Core team</div>
+                </div>
+                <div>
+                  <div class="stat-figure" data-count="2030" data-raw="true">2030</div>
+                  <div class="kpi-sub" data-i18n="kpi_target">Global market target</div>
+                </div>
+              </div>
               <a href="#contact" class="stat-action">
-                <span>Discuss partnership</span>
+                <span data-i18n="hero_partner_link">Partner with Golden Valley</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17 17 7" />
                   <path d="M8 7h9v9" />
@@ -118,57 +138,65 @@
             <div class="stat-tile stat-tile-photo">
               <img src="assets/assembly-bole.jpg" alt="Local industrial assembly workshop in Bole, Addis Ababa" />
               <div class="photo-tile-scrim"></div>
-              <div class="photo-tile-top">Bole Assembly Hub</div>
+              <div class="photo-tile-top">Addis Ababa / Hawassa</div>
               <div class="photo-tile-bottom">
-                <div class="stat-figure-sm" data-count="3" data-suffix=" Pillars">3 Pillars</div>
-                <span>Mobility, Agro-Industry, Trade Tech</span>
+                <div class="stat-figure-sm">6 Sectors</div>
+                <span>Finance, Agro, Commerce, Logistics, Education, Media</span>
               </div>
             </div>
           </div>
 
-          <!-- Center Glass Brand Plate (from Orvante signature) -->
+          <!-- Center Glass Brand Plate -->
           <div class="brand-glass-plate reveal-up">
             <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
               <path d="M8 25L18 9L28 25" stroke="#C99728" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
               <path d="M13 25L18 17L23 25" stroke="#F4F6F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
             <span class="plate-word">GOLDEN VALLEY</span>
-            <span class="plate-sub">Addis Ababa</span>
+            <span class="plate-sub">እኛ እንሆናለን !</span>
           </div>
 
-          <!-- Right Feature Card (inspired by Orvante Out Now card) -->
-          <a href="#fleet" class="hero-feature-card reveal-up">
+          <!-- Right Interactive Highlight Carousel (Upgraded from goldenvalleyplc.com 5-slide hero highlight) -->
+          <div class="hero-feature-card reveal-up" aria-label="Golden Valley highlights">
             <div class="feature-card-head">
               <div>
-                <span class="feature-label">Flagship program</span>
-                <strong>Mobile Gullit CKD Fleet</strong>
+                <span class="feature-label" id="slideTag">Our vision</span>
+                <strong id="slideTitle">Building Ethiopia's Silicon Valley</strong>
               </div>
-              <span class="feature-year">[2026]</span>
+              <span class="feature-year" id="slideCounter">01 / 05</span>
             </div>
             <div class="feature-media-box">
-              <img src="assets/hero-mobile-gullit.jpg" alt="Mobile Gullit vending tricycle operating on a sunlit boulevard in Addis Ababa" />
-              <span class="feature-arrow-disc" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 17 17 7" />
-                  <path d="M8 7h9v9" />
-                </svg>
-              </span>
+              <img id="slideImage" src="assets/hero-mobile-gullit.jpg" alt="Golden Valley Holdings Mobile Gullit showcase in Addis Ababa" />
+              <div class="slide-caption-bar">
+                <span id="slideDesc">A connected home for enterprise, knowledge, and innovation.</span>
+                <div class="slide-controls">
+                  <button type="button" id="slidePrev" aria-label="Previous highlight">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                  </button>
+                  <button type="button" id="slidePause" aria-label="Pause highlight rotation">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="18"/></svg>
+                  </button>
+                  <button type="button" id="slideNext" aria-label="Next highlight">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                  </button>
+                </div>
+              </div>
               <div class="feature-progress-track">
                 <div class="feature-progress-fill" id="heroProgressFill"></div>
               </div>
             </div>
-          </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: BAR & SCROLL-SCRUBBED WORD-BY-WORD MANIFESTO -->
+    <!-- SECTION 2: BAR + SCROLL-SCRUBBED WORD-BY-WORD MANIFESTO -->
     <section id="manifesto" class="manifesto-section">
       <div class="divider-bar">
         <div class="container bar-inner">
-          <span class="bar-left">ADDIS ABABA <span class="muted">AND HAWASSA</span></span>
-          <a href="#ventures" class="bar-center">
-            <span>SCROLL DOWN</span>
+          <span class="bar-left">EST. 2023 <span class="muted">ADDIS ABABA</span></span>
+          <a href="#network" class="bar-center">
+            <span>SCROLL TO EXPLORE</span>
             <span class="bar-arrow-circle" aria-hidden="true">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 5v14" />
@@ -176,106 +204,254 @@
               </svg>
             </span>
           </a>
-          <span class="bar-right">INNOVATING ETHIOPIA'S FUTURE</span>
+          <span class="bar-right">እኛ እንሆናለን !</span>
         </div>
       </div>
 
       <div class="container manifesto-wrap">
-        <p class="manifesto-text" id="manifestoText">
-          We build practical industrial infrastructure, integrated agro-industries, and youth micro-retail networks across Ethiopia. From local CKD assembly in Bole to sustainable aquaculture and horticulture value chains in Hawassa, every Golden Valley venture turns ambition into lasting ownership and economic self-reliance.
+        <p class="manifesto-text" id="manifestoText" data-i18n="manifesto_body">
+          We are building Ethiopia's Silicon Valley by connecting capital, integrated agriculture, mobile retail, logistics, executive education, and media inside one living ecosystem. Every Golden Valley venture reinforces the next, equipping entrepreneurs and families with real infrastructure for lasting ownership.
         </p>
 
-        <p class="manifesto-sub">
-          Moving forward together, from international sourcing to local assembly. <span class="muted">Built for Ethiopia's next generation of entrepreneurs.</span>
-        </p>
+        <div class="vision-mission-row">
+          <div class="vm-item">
+            <h3 data-i18n="vision_label">Our vision</h3>
+            <p>Build Ethiopia's Silicon Valley by connecting enterprise, knowledge, and innovation to compete globally.</p>
+          </div>
+          <div class="vm-item">
+            <h3 data-i18n="mission_label">Our mission</h3>
+            <p>Equip entrepreneurs, families, and enterprises with access to capital, practical knowledge, and connected infrastructure.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 3: HOLDINGS ECOSYSTEM (ALL 3 GOLDEN VALLEY PILLARS) -->
-    <section id="ventures" class="ventures-section">
+    <!-- SECTION 3: UPGRADED GOLDEN VALLEY NETWORK + REAL INTERACTIVE STATISTICAL GRAPH -->
+    <section id="network" class="network-section">
       <div class="container">
         <div class="section-head-split">
-          <h2>Three integrated pillars driving real economy growth</h2>
-          <p>Golden Valley Holdings operates across light-industrial assembly, integrated agriculture, and cross-border business technology to build resilient domestic supply chains.</p>
+          <h2 data-i18n="network_heading">Connected ideas. Measurable growth in motion.</h2>
+          <p>Explore how Golden Valley's six sectors interlock — from Fromi Sacco financing Gulit Mart tricycles to Velocity delivering Ethiopian Garden harvests — backed by interactive growth telemetry.</p>
         </div>
 
-        <div class="ventures-grid">
-          <article class="venture-card">
-            <div class="venture-media">
-              <img src="assets/assembly-bole.jpg" alt="Technicians assembling Mobile Gullit steel frames in Bole, Addis Ababa" loading="lazy" />
-              <span class="venture-index">01</span>
-            </div>
-            <div class="venture-body">
-              <h3>Industrial Mobility &amp; Youth Micro-Retail</h3>
-              <p>Through our flagship Mobile Gullit program in Bole, Addis Ababa, we import bulk Completely Knocked Down (CKD) kits and assemble standardized cargo vending cycles, push-carts, and detachable trailers locally—equipping young Ethiopians with weatherproof, mobile storefronts.</p>
-              <dl class="venture-meta">
-                <div>
-                  <dt>Location</dt>
-                  <dd>Bole, Addis Ababa</dd>
-                </div>
-                <div>
-                  <dt>Scale target</dt>
-                  <dd>2,500 pilot to 120,000+ / yr</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
+        <!-- 3A: REBUILT & FIXED 6-SECTOR RADIAL ECOSYSTEM DIAGRAM -->
+        <div class="network-panel">
+          <div class="network-canvas-wrap">
+            <svg class="network-svg" viewBox="0 0 760 440" role="img" aria-label="Golden Valley six-sector connected ecosystem diagram">
+              <defs>
+                <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#C99728" stop-opacity="0.32" />
+                  <stop offset="100%" stop-color="#0F3D28" stop-opacity="0" />
+                </radialGradient>
+                <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
 
-          <article class="venture-card">
-            <div class="venture-media">
-              <video autoplay muted loop playsinline preload="metadata">
-                <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260815_032550_0386fe58-a20f-497e-bb07-d1266749cc01.mp4" type="video/mp4" />
-              </video>
-              <span class="venture-index">02</span>
-            </div>
-            <div class="venture-body">
-              <h3>Integrated Agro-Industry &amp; Value Chains</h3>
-              <p>Building on our Hawassa agribusiness foundation and affiliated agro-enterprise Ethiopian Garden Integrated Agro-Industry PLC, Golden Valley develops circular agro-models combining integrated fish farming (aquaculture), horticulture, poultry, dairy, and local value-added food processing.</p>
-              <dl class="venture-meta">
-                <div>
-                  <dt>Corridor</dt>
-                  <dd>Hawassa &amp; Rift Valley</dd>
-                </div>
-                <div>
-                  <dt>Focus</dt>
-                  <dd>Integrated farming &amp; processing</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
+              <!-- Subtle concentric guide rings -->
+              <circle cx="380" cy="220" r="190" fill="none" stroke="rgba(244,246,244,0.07)" stroke-dasharray="4 6" />
+              <circle cx="380" cy="220" r="120" fill="none" stroke="rgba(244,246,244,0.09)" />
+              <circle cx="380" cy="220" r="96" fill="url(#hubGlow)" />
 
-          <article class="venture-card">
-            <div class="venture-media">
-              <video autoplay muted loop playsinline preload="metadata">
-                <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261023_081647_05682ad8-bfc0-41de-a226-997234fe04ee.mp4" type="video/mp4" />
-              </video>
-              <span class="venture-index">03</span>
+              <!-- Curved spokes between center (380,220) and 6 sector nodes -->
+              <g id="networkSpokes">
+                <path id="spoke-finance" class="spoke-path is-active" d="M380 220 Q245 140 120 96" />
+                <path id="spoke-agriculture" class="spoke-path" d="M380 220 Q380 135 380 58" />
+                <path id="spoke-commerce" class="spoke-path" d="M380 220 Q515 140 640 96" />
+                <path id="spoke-logistics" class="spoke-path" d="M380 220 Q515 295 640 340" />
+                <path id="spoke-education" class="spoke-path" d="M380 220 Q380 305 380 382" />
+                <path id="spoke-media" class="spoke-path" d="M380 220 Q245 295 120 340" />
+              </g>
+
+              <!-- Animated golden data-flow pulses along every spoke -->
+              <g id="networkParticles">
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#spoke-finance" /></animateMotion></circle>
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="2.8s" begin="0.4s" repeatCount="indefinite"><mpath href="#spoke-agriculture" /></animateMotion></circle>
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="3.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#spoke-commerce" /></animateMotion></circle>
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="3.1s" begin="1.1s" repeatCount="indefinite"><mpath href="#spoke-logistics" /></animateMotion></circle>
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="2.9s" begin="1.5s" repeatCount="indefinite"><mpath href="#spoke-education" /></animateMotion></circle>
+                <circle r="3.5" fill="#DFAE40" filter="url(#softGlow)"><animateMotion dur="3.3s" begin="1.9s" repeatCount="indefinite"><mpath href="#spoke-media" /></animateMotion></circle>
+              </g>
+
+              <!-- Center Golden Valley Hub -->
+              <g transform="translate(380,220)">
+                <circle r="56" fill="#0F3D28" stroke="#C99728" stroke-width="2" />
+                <circle r="47" fill="none" stroke="rgba(244,246,244,0.22)" stroke-width="1" />
+                <text y="-6" text-anchor="middle" fill="#FFFFFF" font-family="Archivo, sans-serif" font-size="13" font-weight="700">Golden Valley</text>
+                <text y="12" text-anchor="middle" fill="#DFAE40" font-family="Inter Tight, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2">ECOSYSTEM</text>
+              </g>
+
+              <!-- 6 Clickable Sector Nodes (Every single node has its own crisp inline icon — fixing goldenvalleyplc.com bug!) -->
+              <g class="net-node is-active" data-sector="finance" transform="translate(120,96)" tabindex="0" role="button" aria-label="Finance sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10h14" /><path d="M4 10V7l6-3 6 3v3" /><path d="M6 10v6" /><path d="M10 10v6" /><path d="M14 10v6" /><path d="M3 16h14" />
+                </g>
+                <text y="48" text-anchor="middle" class="node-label">Finance</text>
+              </g>
+
+              <g class="net-node" data-sector="agriculture" transform="translate(380,58)" tabindex="0" role="button" aria-label="Agriculture sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 17V9" /><path d="M10 9C10 5 14 3 17 3c0 4-2 7-7 6Z" /><path d="M10 11C10 7 6 5 3 5c0 4 2 7 7 6Z" />
+                </g>
+                <text y="-38" text-anchor="middle" class="node-label">Agriculture</text>
+              </g>
+
+              <g class="net-node" data-sector="commerce" transform="translate(640,96)" tabindex="0" role="button" aria-label="Commerce sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7h14l-1.2 9.5a1.5 1.5 0 0 1-1.5 1.3H5.7a1.5 1.5 0 0 1-1.5-1.3L3 7Z" /><path d="M7 7V5a3 3 0 0 1 6 0v2" />
+                </g>
+                <text y="48" text-anchor="middle" class="node-label">Commerce</text>
+              </g>
+
+              <g class="net-node" data-sector="logistics" transform="translate(640,340)" tabindex="0" role="button" aria-label="Logistics sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="10" height="8" rx="1" /><path d="M12 8h4l2 3v2h-6V8Z" /><circle cx="5.5" cy="15" r="1.8" /><circle cx="15" cy="15" r="1.8" />
+                </g>
+                <text y="48" text-anchor="middle" class="node-label">Logistics</text>
+              </g>
+
+              <g class="net-node" data-sector="education" transform="translate(380,382)" tabindex="0" role="button" aria-label="Education sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m2 8 8-4 8 4-8 4-8-4Z" /><path d="M5 10v4.5c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5V10" />
+                </g>
+                <text y="46" text-anchor="middle" class="node-label">Education</text>
+              </g>
+
+              <g class="net-node" data-sector="media" transform="translate(120,340)" tabindex="0" role="button" aria-label="Media sector">
+                <circle r="30" class="node-bg" />
+                <g transform="translate(-10,-10)" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="16" height="11" rx="2" /><path d="m9 7.5 4 2-4 2v-4Z" /><path d="M7 18h6" />
+                </g>
+                <text y="48" text-anchor="middle" class="node-label">Media</text>
+              </g>
+            </svg>
+
+            <div class="network-controls">
+              <div class="sector-pills" id="sectorPills">
+                <button type="button" class="sector-pill is-active" data-sector="finance">Finance</button>
+                <button type="button" class="sector-pill" data-sector="agriculture">Agriculture</button>
+                <button type="button" class="sector-pill" data-sector="commerce">Commerce</button>
+                <button type="button" class="sector-pill" data-sector="logistics">Logistics</button>
+                <button type="button" class="sector-pill" data-sector="education">Education</button>
+                <button type="button" class="sector-pill" data-sector="media">Media</button>
+              </div>
+              <button type="button" class="network-play-btn" id="networkToggleBtn">Pause cycle</button>
             </div>
-            <div class="venture-body">
-              <h3>Business, Trade &amp; Supply-Chain Tech</h3>
-              <p>Golden Valley BTech structures direct OEM partnerships across Asia and Europe, managing ISO-4210 quality compliance, SGS and Bureau Veritas pre-shipment inspection, and Djibouti to Modjo Dry Port logistics to bring world-class hardware to Ethiopian operators at accessible cost.</p>
-              <dl class="venture-meta">
-                <div>
-                  <dt>Trade lane</dt>
-                  <dd>China, India, Europe to Modjo</dd>
-                </div>
-                <div>
-                  <dt>Model</dt>
-                  <dd>OEM / CKD &amp; local assembly</dd>
-                </div>
+          </div>
+
+          <!-- Always-Populated Sector Story Card (fixing goldenvalleyplc.com blank-card bug!) -->
+          <div class="network-detail-card">
+            <div class="network-detail-head">
+              <span class="sector-counter" id="sectorCounter">Sector 01 / 06</span>
+              <span class="growth-pill">Growth in motion</span>
+            </div>
+            <h3 id="sectorTitle">Capital that enables growth</h3>
+            <p id="sectorDesc">Fromi Sacco connects member savings and credit directly with households, youth entrepreneurs, and growing enterprises — including dedicated Gulit Mart and Tricycle financing.</p>
+
+            <div class="sector-ventures-block">
+              <span class="sub-label">Active ventures in this sector</span>
+              <div class="sector-venture-chips" id="sectorVentureChips"></div>
+            </div>
+
+            <div class="sector-synergy-box">
+              <span class="sub-label">Ecosystem link</span>
+              <p id="sectorSynergy">Finances Gulit Mart mobile vending fleets, Ethiopian Garden outgrowers, and GV School tuition accounts.</p>
+            </div>
+
+            <a href="#ecosystem" class="btn-solid-gold" id="sectorExploreBtn">
+              <span>Explore sector ventures</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3B: REAL INTERACTIVE STATISTICAL GROWTH & FLEET SCALE GRAPH (Upgrading the tiny static icon on goldenvalleyplc.com!) -->
+        <div class="analytics-panel" id="analyticsPanel">
+          <div class="analytics-header">
+            <div>
+              <h3 data-i18n="chart_heading">Ecosystem growth &amp; industrial scale telemetry</h3>
+              <p id="chartSubtitle">Interactive milestone progression from 2023 founding to 2030 regional market entry (hover or click any point for exact details).</p>
+            </div>
+            <div class="chart-mode-switch" role="tablist" aria-label="Statistical graph view">
+              <button type="button" role="tab" class="chart-mode-btn is-active" aria-selected="true" data-chart="trajectory">2023-2030 Growth Trajectory</button>
+              <button type="button" role="tab" class="chart-mode-btn" aria-selected="false" data-chart="fleet">Mobile Gullit CKD Scale</button>
+            </div>
+          </div>
+
+          <div class="chart-stage">
+            <div class="chart-svg-wrap" id="chartContainer"></div>
+            <aside class="chart-inspector" id="chartInspector">
+              <span class="inspector-kicker" id="inspKicker">Selected milestone</span>
+              <div class="inspector-big" id="inspValue">10 Ventures</div>
+              <h4 id="inspTitle">2025-2026 Multi-Sector Expansion</h4>
+              <p id="inspDesc">Full 6-sector ecosystem operating across Addis Ababa and Hawassa, launching the 2,500-unit Mobile Gullit Phase 1 CKD assembly pilot.</p>
+              <dl class="inspector-metrics" id="inspMetrics">
+                <div><dt>Active sectors</dt><dd>6 of 6</dd></div>
+                <div><dt>Geographic footprint</dt><dd>Addis Ababa / Hawassa</dd></div>
               </dl>
-            </div>
-          </article>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: FLAGSHIP SPOTLIGHT — MOBILE GULLIT INTERACTIVE FLEET EXPLORER -->
+    <!-- SECTION 4: ALL 10 CONNECTED VENTURES + INTERACTIVE MODAL (FROM goldenvalleyplc.com/ecosystem) -->
+    <section id="ecosystem" class="ecosystem-section">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 data-i18n="ecosystem_heading">Ten connected ventures across six sectors</h2>
+          <p>Filter by sector or select any venture to inspect its product architecture, inclusive value chain, and direct platform links.</p>
+        </div>
+
+        <div class="filter-bar" id="ventureFilters" role="tablist" aria-label="Filter ventures by category">
+          <button type="button" role="tab" class="filter-btn is-active" aria-selected="true" data-cat="All">All ventures (10)</button>
+          <button type="button" role="tab" class="filter-btn" aria-selected="false" data-cat="Finance">Finance (1)</button>
+          <button type="button" role="tab" class="filter-btn" aria-selected="false" data-cat="Agro & Nutrition">Agro &amp; Nutrition (2)</button>
+          <button type="button" role="tab" class="filter-btn" aria-selected="false" data-cat="Commerce & Logistics">Commerce &amp; Logistics (3)</button>
+          <button type="button" role="tab" class="filter-btn" aria-selected="false" data-cat="Advisory & Education">Advisory &amp; Education (2)</button>
+          <button type="button" role="tab" class="filter-btn" aria-selected="false" data-cat="Media & Civic">Media &amp; Civic (2)</button>
+        </div>
+
+        <div class="ventures-matrix" id="venturesGrid"></div>
+
+        <!-- Ethiopian Garden Inclusive Value-Chain Spotlight (3 tabs from /ecosystem) -->
+        <div class="spotlight-bar">
+          <div class="spotlight-left">
+            <span class="gold-label">Agro &amp; nutrition spotlight</span>
+            <h3>Ethiopian Garden's inclusive value chain</h3>
+            <div class="spotlight-tabs" role="tablist" aria-label="Ethiopian Garden value chain stages">
+              <button type="button" role="tab" class="spot-tab is-active" aria-selected="true" data-spot="suppliers">01 Suppliers</button>
+              <button type="button" role="tab" class="spot-tab" aria-selected="false" data-spot="workforce">02 Workforce &amp; distributors</button>
+              <button type="button" role="tab" class="spot-tab" aria-selected="false" data-spot="consumers">03 Consumers</button>
+            </div>
+            <p class="spot-copy" id="spotCopy">Smallholder outgrowers across Hawassa and the Rift Valley supply horticulture, grains, pulses, oilseeds, and integrated aquaculture through structured farming networks.</p>
+          </div>
+          <div class="spotlight-media">
+            <video autoplay muted loop playsinline preload="metadata">
+              <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260815_032550_0386fe58-a20f-497e-bb07-d1266749cc01.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FLAGSHIP INDUSTRIAL PROGRAM — MOBILE GULLIT CKD FLEET -->
     <section id="fleet" class="fleet-section">
       <div class="container">
         <div class="section-head-split">
-          <h2>Flagship spotlight: Mobile Gullit CKD fleet</h2>
-          <p>Engineered for Addis Ababa's steep highland gradients using 1.2-1.4mm virgin carbon steel, CO2/MAG fixture-jig welding, and bolt-together assembly in under 25 minutes.</p>
+          <h2>Flagship industrial program: Gulit Mart &amp; Mobile Gullit CKD fleet</h2>
+          <p>Engineered for Addis Ababa's steep highland gradients using 1.2-1.4mm virgin carbon steel, CO2/MAG fixture-jig welding, and local Bole assembly in under 25 minutes — financed through Fromi Sacco.</p>
         </div>
 
         <div class="fleet-selector" role="tablist" aria-label="Mobile Gullit models">
@@ -295,7 +471,7 @@
 
         <div id="fleetStage" class="fleet-stage" role="tabpanel" aria-labelledby="tabB">
           <div class="fleet-photo-wrap">
-            <img id="fleetImg" src="assets/model-b-vending-cycle.jpg" alt="Model B 6-Speed Event and Vending Cycle studio view" />
+            <img id="fleetImg" src="assets/model-b-vending-cycle.jpg" alt="Model B 6-Speed Event and Vending Cycle studio photograph" />
           </div>
 
           <div class="fleet-spec-panel">
@@ -308,44 +484,23 @@
             </p>
 
             <dl class="fleet-ledger">
-              <div>
-                <dt>Rollout volume</dt>
-                <dd id="specVol">1,000 Phase 1 pilot / 50,000 per year</dd>
-              </div>
-              <div>
-                <dt>Chassis &amp; drivetrain</dt>
-                <dd id="specDrive">36T x 14-34T indexed 6-speed, Shimano Tourney TZ / LTWOO class</dd>
-              </div>
-              <div>
-                <dt>Wheels &amp; payload</dt>
-                <dd id="specLoad">36H heavy rims, 14G galvanized spokes, 80-120 kg retail load</dd>
-              </div>
-              <div>
-                <dt>40ft HQ CKD packing</dt>
-                <dd id="specHq">350-450 nested turnkey kits per container</dd>
-              </div>
+              <div><dt>Rollout volume</dt><dd id="specVol">1,000 Phase 1 pilot / 50,000 per year</dd></div>
+              <div><dt>Chassis &amp; drivetrain</dt><dd id="specDrive">36T x 14-34T indexed 6-speed, Shimano Tourney TZ / LTWOO class</dd></div>
+              <div><dt>Wheels &amp; payload</dt><dd id="specLoad">36H heavy rims, 14G galvanized spokes, 80-120 kg retail load</dd></div>
+              <div><dt>40ft HQ CKD packing</dt><dd id="specHq">350-450 nested turnkey kits per container</dd></div>
             </dl>
 
             <div class="compliance-row">
               <span class="compliance-item">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="m9 12 2 2 4-4" />
-                </svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
                 <span>ISO-9001 &amp; ISO-4210</span>
               </span>
               <span class="compliance-item">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M9 11l3 3L22 4" />
-                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
-                </svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
                 <span>SGS / Bureau Veritas PSI</span>
               </span>
               <span class="compliance-item">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 7v5l3 3" />
-                </svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
                 <span>Under 25-min assembly</span>
               </span>
             </div>
@@ -354,23 +509,93 @@
       </div>
     </section>
 
-    <!-- SECTION 5: LEADERSHIP & TRUST PANEL (INSPIRED BY ORVANTE BORDERED TRUST PANEL) -->
+    <!-- SECTION 6: CONSULTING & ACADEMY (BUSINESS 360 + GV SCHOOL + 7-MODULE MASTERCLASS) -->
+    <section id="academy" class="academy-section">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 data-i18n="academy_heading">Executive advisory &amp; practical enterprise education</h2>
+          <p>Business 360 Consulting Firm and GV School of Business &amp; Technology equip Ethiopian founders, executives, and engineers with MBO/OKR management systems, coding, and robotics skills.</p>
+        </div>
+
+        <div class="academy-grid">
+          <div class="academy-card">
+            <span class="gold-label">Flagship 3-day intensive</span>
+            <h3>Get Ahead of the Competition</h3>
+            <p class="academy-meta">24 contact hours | Beginner, Intermediate &amp; Advanced tracks | Harmony Hotel, Addis Ababa</p>
+
+            <div class="deliverables-box">
+              <span class="sub-label">Four participant deliverables</span>
+              <ul class="clean-list">
+                <li>5-year purpose blueprint</li>
+                <li>Customized MBO departmental scorecard</li>
+                <li>One-page business and competitive canvas</li>
+                <li>90-day financial and cash-flow tracker</li>
+              </ul>
+            </div>
+
+            <div class="academy-contact">
+              <span>Business 360 Advisory Desk:</span>
+              <a href="tel:+251981767480">+251 981 767 480</a>
+              <a href="mailto:service@business360.com">service@business360.com</a>
+            </div>
+          </div>
+
+          <div class="modules-panel">
+            <div class="modules-head">
+              <span class="sub-label">Seven curriculum modules (00 to 06)</span>
+              <span class="school-pill">Business 360 + GV School</span>
+            </div>
+            <div class="modules-list" id="modulesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: INTERACTIVE GROWTH ROADMAP (2023 - 2030) -->
+    <section id="roadmap" class="roadmap-section">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 data-i18n="roadmap_heading">The journey ahead: 2023 to 2030</h2>
+          <p>From establishing our Addis Ababa ecosystem in 2023 to scaling agro-processing, industrial CKD assembly, and regional entry across East Africa and the Middle East.</p>
+        </div>
+
+        <div class="roadmap-track" id="roadmapTrack" role="tablist" aria-label="Growth roadmap milestones">
+          <button type="button" role="tab" class="road-step" aria-selected="false" data-year="2023"><strong>2023</strong><span>Founding</span></button>
+          <button type="button" role="tab" class="road-step" aria-selected="false" data-year="2024"><strong>2024</strong><span>Product Architecture</span></button>
+          <button type="button" role="tab" class="road-step is-active" aria-selected="true" data-year="2025"><strong>2025-26</strong><span>Market Expansion</span></button>
+          <button type="button" role="tab" class="road-step" aria-selected="false" data-year="2027"><strong>2027</strong><span>Industrial Scale</span></button>
+          <button type="button" role="tab" class="road-step" aria-selected="false" data-year="2030"><strong>2030</strong><span>Global Entry</span></button>
+        </div>
+
+        <div class="roadmap-detail-card" id="roadmapDetail">
+          <div class="road-year-big" id="roadYear">2025-26</div>
+          <div class="road-copy">
+            <h3 id="roadTitle">Market expansion &amp; multi-sector integration</h3>
+            <p id="roadDesc">Full market rollout across all 10 ventures, strategic institutional alliances, and launch of the 2,500-unit Mobile Gullit Phase 1 CKD assembly pilot in Bole, Addis Ababa.</p>
+          </div>
+          <div class="road-status" id="roadBadge">Active Phase</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: LEADERSHIP & TRUST PANEL (ORVANTE BORDERED PANEL) -->
     <section id="leadership" class="trust-section">
       <div class="container">
         <div class="trust-panel" id="trustPanel">
           <div class="trust-left">
-            <h2>Led by Ethiopian builders focused on enterprise ownership</h2>
+            <blockquote class="founder-quote">"More than a company: It's a movement. It's an ecosystem."</blockquote>
+            <h2>Founder's perspective</h2>
             <p class="founder-bio">
-              Founded by <strong>Andualem Kidane</strong>, Ethiopian entrepreneur, international business advisor, and public advocate for youth economic independence (featured on Ethiopian business forums including Tuka Talk and KALLEL TV), Golden Valley Holdings bridges global industrial capacity with local job creation across Addis Ababa and Hawassa.
+              <strong>Andualem Kidane</strong>, Founder &amp; Chief Executive Officer of Golden Valley Holdings, is a social entrepreneur and business strategist uniting financial inclusion, agro-industry, corporate advisory, and executive education across Ethiopia.
             </p>
             <div class="leadership-list">
               <div class="leader-row">
                 <strong>Andualem Kidane</strong>
-                <span>Founder &amp; CEO, Golden Valley Holdings</span>
+                <span>Founder &amp; Chief Executive Officer, Golden Valley Holdings</span>
               </div>
               <div class="leader-row">
                 <strong>Degeana A.</strong>
-                <span>Project Director, Industrial Assembly &amp; Youth Enterprise</span>
+                <span>Project Director, Bole Industrial Assembly &amp; Youth Enterprise</span>
               </div>
             </div>
           </div>
@@ -378,70 +603,119 @@
           <div class="trust-cards">
             <div class="trust-card trust-card-light">
               <div class="trust-card-top">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0D3B26" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M3 21h18" />
-                  <path d="M5 21V7l8-4v18" />
-                  <path d="M19 21V11l-6-4" />
-                </svg>
-                <span>Phase 1 Pilot</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0D3B26" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+                <span>Fromi Sacco</span>
               </div>
-              <div class="trust-metric" data-trust-count="2500" data-suffix="">2,500</div>
-              <p>Turnkey CKD units launching local Bole assembly operations across three retail platforms.</p>
+              <div class="trust-metric" data-trust-count="19" data-suffix="">19</div>
+              <p>Tailored financial products: 12 savings accounts and 7 credit lines including Gulit Mart and Tricycle loans.</p>
             </div>
 
             <div class="trust-card trust-card-dark">
               <div class="trust-card-top">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C99728" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M3 12h18" />
-                  <path d="M12 3a14 14 0 0 1 0 18" />
-                  <path d="M12 3a14 14 0 0 0 0 18" />
-                </svg>
-                <span>Annual Horizon</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C99728" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/></svg>
+                <span>CKD Horizon</span>
               </div>
               <div class="trust-metric" data-trust-count="120" data-suffix="K+">120K+</div>
-              <p>Recurring annual CKD rollout framework expanding toward 500,000 units nationwide.</p>
+              <p>Recurring annual Mobile Gullit CKD rollout scaling from 2,500 pilot units toward 500,000 nationwide.</p>
             </div>
 
             <div class="trust-card trust-card-emerald">
               <div class="trust-card-top">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F4F6F4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="m9 12 2 2 4-4" />
-                </svg>
-                <span>Quality Mandate</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F4F6F4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                <span>Core Team</span>
               </div>
-              <div class="trust-metric-text">100% Virgin Steel</div>
-              <p>Zero refurbished parts policy enforced through sealed Golden Samples and SGS inspection.</p>
+              <div class="trust-metric" data-trust-count="15" data-suffix="+">15+</div>
+              <p>Dedicated specialists across advisory, agro-processing, financial services, assembly, and media.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: PARTNERSHIP & CONTACT STUDIO -->
+    <!-- SECTION 9: MEDIA, YEWENZE LIJ FORUM & GOLDEN VALLEY JOURNAL -->
+    <section id="media" class="media-section">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 data-i18n="media_heading">Media, civic dialogue &amp; the Golden Valley Journal</h2>
+          <p>Kallel TV and the Yewenze Lij Socio-Economic Forum bring practical entrepreneurship insights, Oxford-style economic debates, and Ethiopian leadership conversations to communities nationwide.</p>
+        </div>
+
+        <div class="media-grid">
+          <div class="media-feature">
+            <div class="media-feature-head">
+              <div>
+                <span class="gold-label">Kallel TV</span>
+                <h3>Ethiopia. Business. Growth.</h3>
+              </div>
+              <a href="https://kallelmedia.com/" target="_blank" rel="noopener noreferrer" class="ext-link">Visit Kallel Media</a>
+            </div>
+            <div class="topic-pills" id="kallelTopics">
+              <button type="button" class="topic-pill is-active" data-topic="tips">Business Tips</button>
+              <button type="button" class="topic-pill" data-topic="marketing">Marketing Strategies</button>
+              <button type="button" class="topic-pill" data-topic="startups">Startup Ideas</button>
+              <button type="button" class="topic-pill" data-topic="talks">Motivational Talks</button>
+              <button type="button" class="topic-pill" data-topic="leadership">Leadership Skills</button>
+            </div>
+            <p class="topic-copy" id="kallelTopicCopy">Practical operating frameworks helping Ethiopian founders transition from day-to-day trading into structured, scalable enterprises.</p>
+
+            <div class="forum-strip">
+              <div>
+                <strong>Yewenze Lij Socio-Economic Forum</strong>
+                <p>Oxford-style debates, panel discussions, the African Economic Club, and executive breakfast clubs.</p>
+              </div>
+              <a href="https://app.tasklence.com/" target="_blank" rel="noopener noreferrer" class="ext-link">Join forum</a>
+            </div>
+          </div>
+
+          <div class="journal-col">
+            <span class="sub-label">Golden Valley Journal</span>
+            <article class="journal-card">
+              <span class="journal-meta">Insights | 4 min read</span>
+              <h3>Building Ethiopia's Silicon Valley, one connected venture at a time</h3>
+              <p>Why linking cooperative finance, agro-processing, and mobile retail creates compounding resilience.</p>
+            </article>
+            <article class="journal-card">
+              <span class="journal-meta">Stories | 3 min read</span>
+              <h3>From farm to market, a more inclusive food value chain</h3>
+              <p>How Ethiopian Garden connects smallholder outgrowers directly with urban micro-distributors.</p>
+            </article>
+            <article class="journal-card">
+              <span class="journal-meta">Insights | 4 min read</span>
+              <h3>Leadership tools for Ethiopia's growing businesses</h3>
+              <p>Translating MBO scorecards and 90-day cash-flow discipline into daily management habits.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: CONTACT & PARTNERSHIPS STUDIO -->
     <section id="contact" class="contact-section">
       <div class="container contact-grid">
         <div class="contact-left">
-          <h2>Build with Golden Valley Holdings</h2>
-          <p>We partner with Ethiopian municipal bureaus, development institutions, agro-industry investors, and audited OEM manufacturers worldwide.</p>
+          <h2 data-i18n="contact_heading">Build with Golden Valley</h2>
+          <p>Partner with Golden Valley Holdings across investment, municipal youth enterprise programs, Business 360 advisory, agro-processing, or international OEM sourcing.</p>
 
           <dl class="contact-ledger">
             <div>
-              <dt>Operations Hubs</dt>
-              <dd>Bole Sub-City, Addis Ababa / Hawassa, Ethiopia</dd>
+              <dt>Headquarters</dt>
+              <dd>Addis Ababa, Ethiopia (Bole Assembly Hub &amp; Harmony Hotel Masterclass Venue)</dd>
             </div>
             <div>
-              <dt>Executive Office</dt>
-              <dd>Andualem Kidane, Founder &amp; CEO</dd>
+              <dt>Holdings Office</dt>
+              <dd><a href="tel:+251929398040">+251 929 398 040</a> / <a href="mailto:contact@goldenvalleyplc.com">contact@goldenvalleyplc.com</a></dd>
             </div>
             <div>
-              <dt>Direct Telephone &amp; WhatsApp</dt>
-              <dd><a href="tel:+251929398040">+251 929 398 040</a></dd>
+              <dt>Business 360 Consulting Desk</dt>
+              <dd><a href="tel:+251981767480">+251 981 767 480</a> / <a href="mailto:service@business360.com">service@business360.com</a></dd>
             </div>
             <div>
-              <dt>Industrial Assembly Program Desk</dt>
-              <dd><a href="tel:+251992025183">+251 992 025 183</a></dd>
+              <dt>Community Channels</dt>
+              <dd class="social-row">
+                <a href="https://youtube.com/@kallelmedia" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://tiktok.com/@aynwit" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://t.me/goldenvalley" target="_blank" rel="noopener noreferrer">Telegram</a>
+              </dd>
             </div>
           </dl>
         </div>
@@ -459,29 +733,29 @@
               <input id="inqOrg" type="text" placeholder="Company, bureau, or NGO" />
             </div>
             <div class="field-group">
-              <label for="inqDivision">Golden Valley division</label>
+              <label for="inqDivision">Area of interest</label>
               <select id="inqDivision">
-                <option value="Holdings & Strategic Investment">Holdings &amp; strategic investment</option>
-                <option value="Mobile Gullit Fleet & Municipal Bureau">Mobile Gullit fleet &amp; bureau</option>
-                <option value="Integrated Agro-Industry (Hawassa)">Integrated agro-industry (Hawassa)</option>
-                <option value="International OEM / CKD Supply Chain">International OEM / CKD supply</option>
+                <option value="Holdings & Strategic Partnership">Holdings &amp; strategic partnership</option>
+                <option value="Mobile Gullit / Gulit Mart CKD Fleet">Mobile Gullit / Gulit Mart fleet</option>
+                <option value="Fromi Sacco Financial Inclusion">Fromi Sacco membership / finance</option>
+                <option value="Ethiopian Garden Agro-Industry">Ethiopian Garden agro-industry</option>
+                <option value="Business 360 / GV School Academy">Business 360 / Academy masterclass</option>
+                <option value="Kallel TV / Yewenze Lij Media">Kallel TV / Yewenze Lij Forum</option>
               </select>
             </div>
           </div>
 
           <div class="field-group">
             <label for="inqNotes">Project overview</label>
-            <textarea id="inqNotes" rows="3" placeholder="Share partnership goals, order scale, or program inquiry."></textarea>
+            <textarea id="inqNotes" rows="3" placeholder="Share your partnership goals, advisory needs, or fleet requirements."></textarea>
           </div>
 
           <div class="form-actions">
             <button type="submit" class="btn-solid-gold">
               <span>Open WhatsApp inquiry</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17 17 7" />
-                <path d="M8 7h9v9" />
-              </svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
             </button>
+            <button type="button" class="btn-ghost-light" id="emailBtn">Prepare email</button>
             <button type="button" class="btn-ghost-light" id="copySummaryBtn">Copy summary</button>
           </div>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
@@ -492,10 +766,34 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Golden Valley Holdings. Addis Ababa &amp; Hawassa, Ethiopia.</span>
-      <span class="footer-note">Interactive concept site prepared for Golden Valley Holdings</span>
+      <span>&copy; 2026 Golden Valley Holdings. Addis Ababa, Ethiopia. እኛ እንሆናለን !</span>
+      <span class="footer-note">Interactive redesign concept for Golden Valley Holdings</span>
     </div>
   </footer>
+
+  <!-- VENTURE DETAIL MODAL -->
+  <div class="modal-backdrop" id="ventureModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="gold-label" id="modalCategory">Finance</span>
+          <h3 id="modalTitle">Fromi Sacco</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close venture details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-list-wrap">
+        <span class="sub-label" id="modalListLabel">Key products &amp; services</span>
+        <ul class="modal-tags" id="modalProducts"></ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn-solid-gold" id="modalInquireBtn">Inquire about this venture</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-ghost-light" id="modalExternalBtn" hidden>Visit website</a>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
