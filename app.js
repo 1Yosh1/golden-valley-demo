@@ -70,7 +70,6 @@ const I18N = {
   en: {
     nav_network: "Network",
     nav_ecosystem: "Ecosystem",
-    nav_fleet: "Mobile Gullit",
     nav_academy: "Academy",
     nav_roadmap: "Roadmap",
     nav_media: "Media",
@@ -98,7 +97,6 @@ const I18N = {
   am: {
     nav_network: "ኔትወርክ",
     nav_ecosystem: "ኢኮሲስተም",
-    nav_fleet: "ሞባይል ጉሊት",
     nav_academy: "አካዳሚ",
     nav_roadmap: "ፍኖተ ካርታ",
     nav_media: "ሚዲያ",
@@ -142,37 +140,37 @@ if (langToggle) {
   });
 }
 
-// 5. Hero 5-Slide Interactive Highlight Carousel (Upgraded from goldenvalleyplc.com)
+// 5. Hero 5-Slide Interactive Highlight Carousel (Using Official goldenvalleyplc.com photography)
 const HERO_SLIDES = [
   {
     tag: "Our vision",
     title: "Building Ethiopia's Silicon Valley",
     desc: "A connected home for enterprise, knowledge, and innovation.",
-    img: "assets/hero-mobile-gullit.jpg"
+    img: "assets/official/addis-sunset.webp"
   },
   {
     tag: "Our home",
-    title: "Rooted in Addis Ababa & Hawassa",
+    title: "Rooted in Addis Ababa",
     desc: "An Ethiopian ecosystem built locally with a global outlook.",
-    img: "assets/assembly-bole.jpg"
+    img: "assets/official/addis-skyline.webp"
   },
   {
     tag: "Agro & nutrition",
-    title: "Connecting farms to urban markets",
-    desc: "Supporting inclusive food value chains from outgrowers to retail.",
-    img: "assets/model-c-trailer.jpg"
+    title: "Connecting farms to markets",
+    desc: "Supporting inclusive food value chains from production to distribution.",
+    img: "assets/official/agriculture.webp"
   },
   {
     tag: "Advisory & education",
     title: "Growing business leadership",
-    desc: "Practical MBO, OKR, coding, and executive strategy programs.",
-    img: "assets/model-a-pushcart.jpg"
+    desc: "Practical strategy and learning for the next generation of enterprises.",
+    img: "assets/official/business-meeting.webp"
   },
   {
     tag: "Enterprise & trade",
-    title: "Mobile Gullit CKD fleet rollout",
-    desc: "2,500-unit Phase 1 pilot scaling local assembly in Bole.",
-    img: "assets/model-b-vending-cycle.jpg"
+    title: "Creating value across sectors",
+    desc: "Connecting producers, coffee growers, and retailers across our ventures.",
+    img: "assets/official/coffee-harvest.webp"
   }
 ];
 
@@ -288,13 +286,14 @@ if (trustPanel) {
   io.observe(trustPanel);
 }
 
-// 8. ALL 10 VENTURES DATA (Exact inventory from goldenvalleyplc.com/ecosystem)
+// 8. ALL 10 VENTURES DATA (With Official Logos & Editorial Photography from goldenvalleyplc.com)
 const VENTURES = [
   {
     id: "fromi",
     name: "Fromi Sacco",
     category: "Finance",
     badge: "19 Financial Products",
+    logo: "assets/official/fromilogo.png",
     summary: "Member-owned savings and credit cooperative providing tailored accounts and enterprise loans for households, women entrepreneurs, agri-business, and mobile vending fleets.",
     products: [
       "SME Savings", "Commercial Savings", "Agri-Business", "Etege Women Entrepreneurs",
@@ -309,6 +308,7 @@ const VENTURES = [
     name: "Ethiopian Garden Share Company",
     category: "Agro & Nutrition",
     badge: "Outgrower Network",
+    image: "assets/official/farm-work.webp",
     summary: "Integrated agro-processing enterprise linking smallholder outgrowers in Hawassa and the Rift Valley with mixed farming, aquaculture, fortified foods, and urban markets.",
     products: [
       "Smallholder Outgrower Networks", "Mixed Farming & Aquaculture",
@@ -320,18 +320,19 @@ const VENTURES = [
     name: "Belcha Coffee",
     category: "Agro & Nutrition",
     badge: "Coffee Value Chain",
+    image: "assets/official/coffee-harvest.webp",
     summary: "Specialty Ethiopian coffee brand bridging highland producers directly with domestic hospitality and global consumer markets.",
     products: ["Roasted Ethiopian Coffee", "Origin Sourcing", "Consumer & B2B Retail Packs"]
   },
   {
     id: "gulit-mart",
-    name: "Gulit Mart (Mobile Gullit)",
+    name: "Gulit Mart",
     category: "Commerce & Logistics",
-    badge: "Flagship CKD Fleet",
-    summary: "Community micro-retail network deploying locally assembled flat-pack push-carts, 6-speed vending cycles, and detachable trailers for youth street commerce.",
+    badge: "Community Retail",
+    image: "assets/official/farm-work.webp",
+    summary: "Community retail and micro-distribution network linking local Ethiopian producers, retailers, and urban neighborhoods.",
     products: [
-      "Model A Flat-Pack Push-Cart", "Model B 6-Speed Vending Cycle",
-      "Model C 2-Wheel Vending Trailer", "Bole CKD Assembly Hub", "Micro-Distribution"
+      "Community Retail Channels", "Micro-Distribution Networks", "Local Merchant Access"
     ]
   },
   {
@@ -339,6 +340,7 @@ const VENTURES = [
     name: "Adulis Gebeya",
     category: "Commerce & Logistics",
     badge: "Digital Commerce",
+    image: "assets/official/addis-skyline.webp",
     summary: "Digital marketplace connecting Ethiopian merchants, ecosystem producers, and local retailers with modern commerce infrastructure.",
     products: ["Digital Marketplace", "Merchant Onboarding", "Ecosystem B2B Trade"]
   },
@@ -347,7 +349,8 @@ const VENTURES = [
     name: "Velocity Distribution & Logistics",
     category: "Commerce & Logistics",
     badge: "Supply Chain",
-    summary: "Integrated logistics and distribution backbone coordinating Djibouti–Modjo import flows and last-mile fulfillment across Golden Valley ventures.",
+    image: "assets/official/addis-sunset.webp",
+    summary: "Integrated logistics and distribution backbone coordinating supply-chain flows and product delivery across Golden Valley ventures.",
     products: ["Inter-Venture Fulfillment", "Last-Mile Distribution", "Supply Chain Coordination"]
   },
   {
@@ -355,6 +358,7 @@ const VENTURES = [
     name: "Business 360 Consulting Firm",
     category: "Advisory & Education",
     badge: "Executive Advisory",
+    image: "assets/official/business-meeting.webp",
     summary: "Corporate strategy and organizational execution firm delivering MBO/OKR management systems and the flagship 'Get Ahead of the Competition' executive masterclass.",
     products: [
       "Strategic Advisory", "MBO & OKR Systems", "3-Day Executive Masterclass",
@@ -366,6 +370,7 @@ const VENTURES = [
     name: "GV School of Business & Technology",
     category: "Advisory & Education",
     badge: "Tech & Leadership",
+    image: "assets/official/business-team.webp",
     summary: "Applied business and technology academy building Ethiopia's next generation of software engineers, robotics builders, and enterprise managers.",
     products: ["Coding Bootcamps", "Robotics Labs", "Hardware Architecture", "Leadership Education", "E-Learning"]
   },
@@ -374,6 +379,7 @@ const VENTURES = [
     name: "Kallel TV",
     category: "Media & Civic",
     badge: "Business Media",
+    image: "assets/official/addis-sunset.webp",
     summary: "Ethiopian entrepreneurship and leadership media platform broadcasting practical business tips, startup ideas, marketing playbooks, and executive talks.",
     products: ["Business Tips", "Marketing Strategies", "Startup Ideas", "Motivational Talks", "Leadership Skills"],
     url: "https://kallelmedia.com/"
@@ -383,6 +389,7 @@ const VENTURES = [
     name: "Yewenze Lij Socio-Economic Forum",
     category: "Media & Civic",
     badge: "Civic Dialogue",
+    logo: "assets/official/yewenzelijlogo.png",
     summary: "Public intellectual and business community convening Oxford-style economic debates, policy panels, the African Economic Club, and executive breakfast clubs.",
     products: ["Oxford-Style Debates", "Economic Panel Discussions", "African Economic Club", "Executive Breakfast Clubs"],
     url: "https://app.tasklence.com/"
@@ -397,12 +404,12 @@ const SECTORS = {
     desc: "Fromi Sacco connects member savings and credit with households and growing enterprises across 12 savings products and 7 tailored loan lines.",
     ventures: ["fromi"],
     category: "Finance",
-    synergy: "Finances Gulit Mart mobile vending tricycles, Ethiopian Garden outgrowers, and Study @ GV SBT tuition accounts."
+    synergy: "Finances Gulit Mart micro-retailers, Ethiopian Garden outgrowers, and Study @ GV SBT tuition accounts."
   },
   agriculture: {
     num: "02",
     title: "From farms to food markets",
-    desc: "Ethiopian Garden Share Company and Belcha Coffee unite smallholder outgrowers, integrated aquaculture, processing, and branded retail.",
+    desc: "Ethiopian Garden Share Company and Belcha Coffee unite smallholder outgrowers, integrated farming, processing, and branded retail.",
     ventures: ["ethiopian-garden", "belcha"],
     category: "Agro & Nutrition",
     synergy: "Supplies hygienically packaged fortified foods and Ethiopian coffee directly into Gulit Mart and Adulis Gebeya."
@@ -410,18 +417,18 @@ const SECTORS = {
   commerce: {
     num: "03",
     title: "Markets that connect people",
-    desc: "Adulis Gebeya and Gulit Mart bridge digital marketplaces with standardized street-level micro-retail across Addis Ababa.",
+    desc: "Adulis Gebeya and Gulit Mart help link businesses, local retailers, and Ethiopian communities across digital and neighborhood commerce.",
     ventures: ["adulis", "gulit-mart"],
     category: "Commerce & Logistics",
-    synergy: "Creates urban retail demand for Ethiopian Garden harvests while giving youth accessible storefront ownership."
+    synergy: "Creates urban retail demand for Ethiopian Garden harvests while expanding merchant access."
   },
   logistics: {
     num: "04",
     title: "Moving value across the network",
-    desc: "Velocity Distribution & Logistics coordinates bulk CKD container inflows through Djibouti and Modjo alongside local urban distribution.",
+    desc: "Velocity Distribution & Logistics supports the movement of products between Golden Valley ventures and their customers.",
     ventures: ["velocity"],
     category: "Commerce & Logistics",
-    synergy: "Moves raw CKD kits to the Bole assembly floor and delivers finished food and retail goods across city zones."
+    synergy: "Coordinates supply chain fulfillment connecting rural production and urban distribution points."
   },
   education: {
     num: "05",
@@ -429,7 +436,7 @@ const SECTORS = {
     desc: "Business 360 Consulting Firm and GV School of Business & Technology build MBO/OKR management rigor, coding, and hardware engineering talent.",
     ventures: ["business-360", "gv-school"],
     category: "Advisory & Education",
-    synergy: "Trains founders, cooperative leaders, and technical assembly teams scaling Golden Valley ventures."
+    synergy: "Trains founders, cooperative leaders, and technical teams scaling Ethiopian enterprises."
   },
   media: {
     num: "06",
@@ -509,15 +516,14 @@ setInterval(() => {
   selectSector(next);
 }, 4600);
 
-// 10. REAL INTERACTIVE STATISTICAL CHART (2 Modes: 2023-2030 Trajectory & Mobile Gullit CKD Scale)
+// 10. REAL INTERACTIVE STATISTICAL CHART (2 Modes: 2023-2030 Trajectory & Ecosystem by Sector)
 const TRAJECTORY_DATA = [
   {
     year: "2023",
     ventures: 2,
-    sectors: 2,
-    valueLabel: "2 Ventures",
+    valueLabel: "Founding",
     title: "2023 Founding in Addis Ababa",
-    desc: "Establishment of the Golden Valley Holdings vision, laying the groundwork for connected Ethiopian enterprise and technology.",
+    desc: "Establishment of the Golden Valley business and technology ecosystem, laying the foundation for connected Ethiopian enterprise.",
     m1Label: "Active sectors",
     m1Val: "2 of 6",
     m2Label: "Focus",
@@ -526,107 +532,114 @@ const TRAJECTORY_DATA = [
   {
     year: "2024",
     ventures: 5,
-    sectors: 4,
     valueLabel: "5 Ventures",
-    title: "2024 Core Product Architecture",
-    desc: "Launch of Fromi Sacco savings/credit architecture, Business 360 curricula, Kallel TV media, and brand ecosystem identity.",
+    title: "2024 Product Development",
+    desc: "Core services, Fromi Sacco product architecture (12 savings + 7 loans), Business 360 curricula, and unified brand identity.",
     m1Label: "Active sectors",
     m1Val: "4 of 6",
-    m2Label: "Milestone",
+    m2Label: "Financial suite",
     m2Val: "19 SACCO products"
   },
   {
     year: "2025",
-    ventures: 8,
-    sectors: 6,
-    valueLabel: "8 Ventures",
-    title: "2025 Multi-Sector Rollout",
-    desc: "All six sectors active across finance, agro-industry, commerce, logistics, education, and civic media with strategic alliances.",
+    ventures: 10,
+    valueLabel: "10 Ventures",
+    title: "2025 Market Expansion",
+    desc: "Market rollout across all 10 ventures, strategic alliances, and multi-sector integration spanning finance, agro, commerce, logistics, education, and media.",
     m1Label: "Active sectors",
     m1Val: "6 of 6",
-    m2Label: "Footprint",
-    m2Val: "Addis & Hawassa"
-  },
-  {
-    year: "2026",
-    ventures: 10,
-    sectors: 6,
-    valueLabel: "10 Ventures",
-    title: "2026 Bole CKD Assembly Pilot",
-    desc: "Ten connected ventures operating together alongside the 2,500-unit Mobile Gullit Phase 1 turnkey CKD pilot assembly program.",
-    m1Label: "Pilot fleet",
-    m1Val: "2,500 CKD units",
     m2Label: "Core team",
     m2Val: "15+ specialists"
   },
   {
     year: "2027",
     ventures: 12,
-    sectors: 6,
-    valueLabel: "120K Units/Yr",
-    title: "2027 Industrial Scale & Agro-Processing",
-    desc: "Planned Phase 2 industrial recognition: 120,000/yr recurring CKD assembly capacity and expanded Ethiopian Garden agro-processing.",
-    m1Label: "CKD target",
-    m1Val: "120,000 / yr",
-    m2Label: "Compliance",
-    m2Val: "ISO-9001 / 4210"
+    valueLabel: "Phase 2 Scale",
+    title: "2027 Industrial Recognition",
+    desc: "Planned agro-processing scale through Ethiopian Garden, phase two expansion across commercial ventures, and institutional benchmarking.",
+    m1Label: "Priority",
+    m1Val: "Agro-processing",
+    m2Label: "Benchmark",
+    m2Val: "Institutional scale"
   },
   {
     year: "2030",
     ventures: 15,
-    sectors: 6,
-    valueLabel: "East Africa+",
-    title: "2030 Regional & Global Market Entry",
-    desc: "Targeted regional expansion across East Africa and the Middle East with export-ready Ethiopian brands and up to 500k/yr mobility capacity.",
-    m1Label: "Mobility horizon",
-    m1Val: "Up to 500K / yr",
-    m2Label: "Markets",
-    m2Val: "East Africa & MENA"
+    valueLabel: "Global Entry",
+    title: "2030 Global Market Entry",
+    desc: "Targeted regional scale across East Africa and the Middle East with export-ready Ethiopian brands and international market participation.",
+    m1Label: "Regions",
+    m1Val: "East Africa & MENA",
+    m2Label: "Ambition",
+    m2Val: "Global participation"
   }
 ];
 
-const FLEET_CHART_DATA = [
+const SECTOR_CHART_DATA = [
   {
-    sku: "Model A",
-    short: "Push-Cart Store",
-    pilot: 1000,
-    annual: 40000,
-    hq: "500+ kits / 40ft HQ",
-    valueLabel: "40,000 / yr",
-    title: "Model A: Flat-Pack Push-Cart Store",
-    desc: "Zero-pedal modular steel display push-cart with Oxford canopy (uses buyer's 20-inch rear wheel stock) for fixed street markets.",
-    m1Label: "Phase 1 pilot",
-    m1Val: "1,000 units",
-    m2Label: "40ft HQ density",
-    m2Val: "500+ kits"
+    label: "Commerce & Logistics",
+    short: "Commerce",
+    ventures: 3,
+    offerings: 9,
+    valueLabel: "3 Ventures",
+    title: "Commerce & Logistics (3 Ventures)",
+    desc: "Adulis Gebeya digital marketplace, Gulit Mart community retail, and Velocity Distribution & Logistics moving goods across the network.",
+    m1Label: "Ventures",
+    m1Val: "Adulis, Gulit, Velocity",
+    m2Label: "Role",
+    m2Val: "Market & delivery"
   },
   {
-    sku: "Model B",
-    short: "6-Speed Cycle",
-    pilot: 1000,
-    annual: 50000,
-    hq: "350-450 kits / 40ft HQ",
-    valueLabel: "50,000 / yr",
-    title: "Model B: 6-Speed Event & Vending Cycle",
-    desc: "Heavy-duty 26-inch 6-speed highland cargo cycle (36T x 14-34T, 80-120 kg load) with bolt-on rear display rack, fold-out counter, and canopy.",
-    m1Label: "Phase 1 pilot",
-    m1Val: "1,000 units",
-    m2Label: "40ft HQ density",
-    m2Val: "350-450 kits"
+    label: "Agro & Nutrition",
+    short: "Agro",
+    ventures: 2,
+    offerings: 8,
+    valueLabel: "2 Ventures",
+    title: "Agro & Nutrition (2 Ventures)",
+    desc: "Ethiopian Garden Share Company outgrower networks, mixed farming, fortified foods, and Belcha Coffee connecting farms to consumers.",
+    m1Label: "Ventures",
+    m1Val: "Ethiopian Garden, Belcha",
+    m2Label: "Model",
+    m2Val: "Farm to market"
   },
   {
-    sku: "Model C",
-    short: "2-Wheel Trailer",
-    pilot: 500,
-    annual: 30000,
-    hq: "450-550 kits / 40ft HQ",
-    valueLabel: "30,000 / yr",
-    title: "Model C: Detachable 2-Wheel Trailer",
-    desc: "Universal tow-hitch vending trailer with dual 20-inch heavy wheelsets, lockable lower steel storage box, 3-tier shelves, and scalloped canopy.",
-    m1Label: "Phase 1 pilot",
-    m1Val: "500 units",
-    m2Label: "40ft HQ density",
-    m2Val: "450-550 kits"
+    label: "Advisory & Education",
+    short: "Education",
+    ventures: 2,
+    offerings: 12,
+    valueLabel: "2 Ventures",
+    title: "Advisory & Education (2 Ventures)",
+    desc: "Business 360 Consulting Firm (MBO/OKR advisory & 7-module masterclass) and GV School of Business & Technology (coding, robotics, leadership).",
+    m1Label: "Masterclass",
+    m1Val: "7 modules / 24 hrs",
+    m2Label: "Deliverables",
+    m2Val: "4 executive tools"
+  },
+  {
+    label: "Media & Civic",
+    short: "Media",
+    ventures: 2,
+    offerings: 9,
+    valueLabel: "2 Ventures",
+    title: "Media & Civic (2 Ventures)",
+    desc: "Kallel TV business media (5 content pillars) and Yewenze Lij Socio-Economic Forum (Oxford-style debates, panels, African Economic Club).",
+    m1Label: "Ventures",
+    m1Val: "Kallel TV, Yewenze Lij",
+    m2Label: "Reach",
+    m2Val: "Public dialogue"
+  },
+  {
+    label: "Finance",
+    short: "Finance",
+    ventures: 1,
+    offerings: 19,
+    valueLabel: "19 Products",
+    title: "Finance — Fromi Sacco (19 Products)",
+    desc: "Member-owned cooperative offering 12 specialized savings accounts and 7 credit lines fueling households, SMEs, and Golden Valley ventures.",
+    m1Label: "Savings lines",
+    m1Val: "12 products",
+    m2Label: "Loan lines",
+    m2Val: "7 credit products"
   }
 ];
 
@@ -718,62 +731,61 @@ function renderTrajectoryChart(activeIdx = 3) {
   });
 }
 
-function renderFleetChart(activeIdx = 1) {
+function renderSectorChart(activeIdx = 0) {
   const W = 680;
   const H = 300;
-  const pad = { top: 32, right: 28, bottom: 48, left: 56 };
+  const pad = { top: 34, right: 28, bottom: 48, left: 48 };
   const plotW = W - pad.left - pad.right;
   const plotH = H - pad.top - pad.bottom;
-  const maxVal = 55000;
+  const maxVal = 20;
 
-  const gridLines = [0, 15000, 30000, 45000, 55000]
+  const gridLines = [0, 5, 10, 15, 20]
     .map((v) => {
       const y = pad.top + plotH - (v / maxVal) * plotH;
       return `
         <line x1="${pad.left}" y1="${y}" x2="${W - pad.right}" y2="${y}" stroke="rgba(244,246,244,0.1)" />
-        <text x="${pad.left - 10}" y="${y + 4}" text-anchor="end" fill="#96A89F" font-size="11" font-family="Inter Tight, sans-serif">${v === 0 ? "0" : `${v / 1000}k`}</text>
+        <text x="${pad.left - 10}" y="${y + 4}" text-anchor="end" fill="#96A89F" font-size="11" font-family="Inter Tight, sans-serif">${v}</text>
       `;
     })
     .join("");
 
-  const groupW = plotW / FLEET_CHART_DATA.length;
-  const barsSvg = FLEET_CHART_DATA.map((d, i) => {
+  const groupW = plotW / SECTOR_CHART_DATA.length;
+  const barsSvg = SECTOR_CHART_DATA.map((d, i) => {
     const active = i === activeIdx;
     const cx = pad.left + groupW * i + groupW / 2;
-    const annualH = (d.annual / maxVal) * plotH;
-    const pilotH = Math.max(12, (d.pilot / maxVal) * plotH * 6); // scaled visibility indicator with exact label
-    const yAnnual = pad.top + plotH - annualH;
-    const yPilot = pad.top + plotH - pilotH;
+    const offH = (d.offerings / maxVal) * plotH;
+    const venH = (d.ventures / maxVal) * plotH * 3.5;
+    const yOff = pad.top + plotH - offH;
+    const yVen = pad.top + plotH - venH;
     return `
-      <g class="chart-point-hit" data-fidx="${i}" tabindex="0" role="button" aria-label="${d.title}">
-        <rect x="${cx - 46}" y="${yPilot}" width="36" height="${pilotH}" rx="4" fill="#195B3C" stroke="${active ? "#FFFFFF" : "rgba(244,246,244,0.25)"}" stroke-width="1.2" />
-        <text x="${cx - 28}" y="${yPilot - 6}" text-anchor="middle" fill="#B8D4C4" font-size="10.5" font-family="Inter Tight, sans-serif">${d.pilot.toLocaleString()}</text>
-        <rect x="${cx - 2}" y="${yAnnual}" width="48" height="${annualH}" rx="4" fill="${active ? "#DFAE40" : "#C99728"}" opacity="${active ? "1" : "0.75"}" stroke="${active ? "#FFFFFF" : "none"}" stroke-width="1.5" />
-        <text x="${cx + 22}" y="${yAnnual - 8}" text-anchor="middle" fill="${active ? "#FFFFFF" : "#DFAE40"}" font-size="12" font-weight="700" font-family="Archivo, sans-serif">${d.annual / 1000}K/yr</text>
-        <text x="${cx}" y="${pad.top + plotH + 22}" text-anchor="middle" fill="${active ? "#DFAE40" : "#F4F6F4"}" font-size="12.5" font-weight="700" font-family="Archivo, sans-serif">${d.sku}</text>
-        <text x="${cx}" y="${pad.top + plotH + 37}" text-anchor="middle" fill="#96A89F" font-size="11" font-family="Inter Tight, sans-serif">${d.short}</text>
+      <g class="chart-point-hit" data-sidx="${i}" tabindex="0" role="button" aria-label="${d.title}">
+        <rect x="${cx - 34}" y="${yVen}" width="26" height="${venH}" rx="4" fill="#195B3C" stroke="${active ? "#FFFFFF" : "rgba(244,246,244,0.25)"}" stroke-width="1.2" />
+        <text x="${cx - 21}" y="${yVen - 6}" text-anchor="middle" fill="#B8D4C4" font-size="10.5" font-family="Inter Tight, sans-serif">${d.ventures}v</text>
+        <rect x="${cx - 2}" y="${yOff}" width="34" height="${offH}" rx="4" fill="${active ? "#DFAE40" : "#C99728"}" opacity="${active ? "1" : "0.75"}" stroke="${active ? "#FFFFFF" : "none"}" stroke-width="1.5" />
+        <text x="${cx + 15}" y="${yOff - 7}" text-anchor="middle" fill="${active ? "#FFFFFF" : "#DFAE40"}" font-size="11.5" font-weight="700" font-family="Archivo, sans-serif">${d.offerings}</text>
+        <text x="${cx}" y="${pad.top + plotH + 24}" text-anchor="middle" fill="${active ? "#DFAE40" : "#F4F6F4"}" font-size="12" font-weight="700" font-family="Archivo, sans-serif">${d.short}</text>
       </g>
     `;
   }).join("");
 
   chartContainer.innerHTML = `
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mobile Gullit Phase 1 pilot vs Phase 2 annual CKD volume">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Golden Valley ventures and product lines by sector">
       ${gridLines}
       <g transform="translate(${pad.left}, 12)">
-        <rect width="10" height="10" rx="2" fill="#195B3C" /><text x="16" y="9" fill="#B8D4C4" font-size="11" font-family="Inter Tight, sans-serif">Phase 1 Pilot (2,500 total)</text>
-        <rect x="175" width="10" height="10" rx="2" fill="#DFAE40" /><text x="191" y="9" fill="#DFAE40" font-size="11" font-family="Inter Tight, sans-serif">Phase 2 Annual Target (120,000/yr total)</text>
+        <rect width="10" height="10" rx="2" fill="#195B3C" /><text x="16" y="9" fill="#B8D4C4" font-size="11" font-family="Inter Tight, sans-serif">Connected Ventures (10 total)</text>
+        <rect x="195" width="10" height="10" rx="2" fill="#DFAE40" /><text x="211" y="9" fill="#DFAE40" font-size="11" font-family="Inter Tight, sans-serif">Active Product / Program Lines</text>
       </g>
       ${barsSvg}
     </svg>
   `;
 
-  chartSubtitle.textContent = "Official Mobile Gullit CKD rollout volumes comparing Phase 1 pilot orders (2,500 units) against Phase 2 annual targets (120,000/yr).";
-  updateInspector(FLEET_CHART_DATA[activeIdx], `${FLEET_CHART_DATA[activeIdx].sku} Telemetry`);
+  chartSubtitle.textContent = "Breakdown of Golden Valley's 10 connected ventures and product lines across every operating category (hover or click any bar).";
+  updateInspector(SECTOR_CHART_DATA[activeIdx], `${SECTOR_CHART_DATA[activeIdx].label}`);
 
   chartContainer.querySelectorAll(".chart-point-hit").forEach((g) => {
-    const idx = Number(g.dataset.fidx);
-    g.addEventListener("mouseenter", () => renderFleetChart(idx));
-    g.addEventListener("click", () => renderFleetChart(idx));
+    const idx = Number(g.dataset.sidx);
+    g.addEventListener("mouseenter", () => renderSectorChart(idx));
+    g.addEventListener("click", () => renderSectorChart(idx));
   });
 }
 
@@ -784,12 +796,12 @@ document.querySelectorAll(".chart-mode-btn").forEach((btn) => {
       b.classList.toggle("is-active", act);
       b.setAttribute("aria-selected", String(act));
     });
-    if (btn.dataset.chart === "trajectory") renderTrajectoryChart(3);
-    else renderFleetChart(1);
+    if (btn.dataset.chart === "trajectory") renderTrajectoryChart(2);
+    else renderSectorChart(4);
   });
 });
 
-renderTrajectoryChart(3);
+renderTrajectoryChart(2);
 
 // 11. RENDER ALL 10 VENTURES + CATEGORY FILTER + MODAL
 const venturesGrid = document.getElementById("venturesGrid");
@@ -836,8 +848,14 @@ function renderVentures(category = "All") {
   list.forEach((v) => {
     const card = document.createElement("article");
     card.className = "eco-card";
+    const mediaHtml = v.logo
+      ? `<div class="eco-logo-pill"><img src="${v.logo}" alt="${v.name} logo" loading="lazy" /></div>`
+      : v.image
+        ? `<img class="eco-thumb" src="${v.image}" alt="${v.name}" loading="lazy" />`
+        : "";
     card.innerHTML = `
       <div>
+        ${mediaHtml}
         <div class="eco-card-top">
           <span class="eco-cat">${v.category}</span>
           <span class="eco-badge">${v.badge}</span>
@@ -872,16 +890,23 @@ document.querySelectorAll(".filter-btn").forEach((btn) => {
 });
 renderVentures("All");
 
-// 12. Ethiopian Garden Inclusive Model Spotlight Tabs
-const SPOTLIGHT_COPY = {
-  suppliers:
-    "Smallholder outgrowers across Hawassa and the Rift Valley supply horticulture, grains, pulses, oilseeds, and integrated aquaculture through structured farming networks.",
-  workforce:
-    "Youth and women-led micro-distribution channels, supported by Fromi Sacco and Gulit Mart fleets, connect rural harvests directly with high-footfall urban demand.",
-  consumers:
-    "Affordable, hygienically packaged fortified foods and Ethiopian coffee connect local nutrition needs with growing urban and regional markets."
+// 12. Ethiopian Garden Inclusive Model Spotlight Tabs (Swaps official photos too)
+const SPOTLIGHT_DATA = {
+  suppliers: {
+    copy: "Smallholder outgrowers across Hawassa and the Rift Valley supply horticulture, grains, pulses, oilseeds, and integrated aquaculture through structured farming networks.",
+    img: "assets/official/agriculture.webp"
+  },
+  workforce: {
+    copy: "Youth and women-led micro-distribution channels, supported by Fromi Sacco and Gulit Mart fleets, connect rural harvests directly with high-footfall urban demand.",
+    img: "assets/official/farm-work.webp"
+  },
+  consumers: {
+    copy: "Affordable, hygienically packaged fortified foods and Ethiopian coffee connect local nutrition needs with growing urban and regional markets.",
+    img: "assets/official/coffee-harvest.webp"
+  }
 };
 const spotCopy = document.getElementById("spotCopy");
+const spotImage = document.getElementById("spotImage");
 document.querySelectorAll(".spot-tab").forEach((btn) => {
   btn.addEventListener("click", () => {
     document.querySelectorAll(".spot-tab").forEach((b) => {
@@ -889,69 +914,13 @@ document.querySelectorAll(".spot-tab").forEach((btn) => {
       b.classList.toggle("is-active", act);
       b.setAttribute("aria-selected", String(act));
     });
-    if (spotCopy) spotCopy.textContent = SPOTLIGHT_COPY[btn.dataset.spot];
+    const item = SPOTLIGHT_DATA[btn.dataset.spot];
+    if (spotCopy && item) spotCopy.textContent = item.copy;
+    if (spotImage && item) spotImage.src = item.img;
   });
 });
 
-// 13. Mobile Gullit 3-Model Fleet Explorer
-const FLEET_MODELS = {
-  modelA: {
-    title: "Flat-Pack Push-Cart Store",
-    badge: "No Rear Wheels Needed",
-    img: "assets/model-a-pushcart.jpg",
-    alt: "Model A Flat-Pack Push-Cart Store studio photograph",
-    desc: "Zero-pedal flat-pack steel retail push-cart with rear push handlebar, chain-supported fold-out side counters, multi-tier upper shelving, front swivel caster, and branded Oxford canopy. Designed to mount onto buyer's existing 20-inch rear wheel stock.",
-    vol: "1,000 Phase 1 pilot / 40,000 per year",
-    drive: "Zero-pedal push frame, CO2/MAG welded steel display panels, swivel caster",
-    load: "Multi-tier shelves, fold-out counters, branded UV/waterproof Oxford canopy",
-    hq: "500+ nested flat-pack kits per 40ft HQ container"
-  },
-  modelB: {
-    title: "6-Speed Event & Vending Cycle",
-    badge: "Turnkey CKD Kit",
-    img: "assets/model-b-vending-cycle.jpg",
-    alt: "Model B 6-Speed Event and Vending Cycle studio photograph",
-    desc: "Heavy-duty 26-inch cargo chassis built with a wide-range 36T x 14-34T 6-speed drivetrain for Addis Ababa hills, paired with a pre-drilled bolt-on rear steel display rack, multi-tier shelves, side pegboard, fold-out counter, and branded Oxford canopy.",
-    vol: "1,000 Phase 1 pilot / 50,000 per year",
-    drive: "36T x 14-34T indexed 6-speed, Shimano Tourney TZ / LTWOO class",
-    load: "36H heavy rims, 14G galvanized spokes, 80-120 kg retail load",
-    hq: "350-450 nested turnkey kits per 40ft HQ container"
-  },
-  modelC: {
-    title: "Detachable 2-Wheel Trailer",
-    badge: "Universal Bike Tow Hitch",
-    img: "assets/model-c-trailer.jpg",
-    alt: "Model C Detachable 2-Wheel Vending Trailer studio photograph",
-    desc: "Heavy-duty towable retail trailer kit with universal bicycle tow hitch, dual 20-inch heavy-duty wheelsets, lower lockable steel storage box, three-tier display shelving, fold-out service counters, and full scalloped branded Oxford canopy.",
-    vol: "500 Phase 1 pilot / 30,000 per year",
-    drive: "Universal bicycle tow hitch (trailer unit only, no front pedal bike)",
-    load: "2 x 20-inch heavy wheelsets (36H rims, 14G spokes), lockable storage box",
-    hq: "450-550 nested trailer kits per 40ft HQ container"
-  }
-};
-
-document.querySelectorAll(".fleet-tab").forEach((tab) => {
-  tab.addEventListener("click", () => {
-    const m = FLEET_MODELS[tab.dataset.model];
-    if (!m) return;
-    document.querySelectorAll(".fleet-tab").forEach((t) => {
-      const act = t === tab;
-      t.classList.toggle("is-active", act);
-      t.setAttribute("aria-selected", String(act));
-    });
-    document.getElementById("fleetImg").src = m.img;
-    document.getElementById("fleetImg").alt = m.alt;
-    document.getElementById("fleetTitle").textContent = m.title;
-    document.getElementById("fleetBadge").textContent = m.badge;
-    document.getElementById("fleetDesc").textContent = m.desc;
-    document.getElementById("specVol").textContent = m.vol;
-    document.getElementById("specDrive").textContent = m.drive;
-    document.getElementById("specLoad").textContent = m.load;
-    document.getElementById("specHq").textContent = m.hq;
-  });
-});
-
-// 14. Consulting & Academy 7 Modules (00 - 06)
+// 13. Consulting & Academy 7 Modules (00 - 06)
 const ACADEMY_MODULES = [
   ["00", "Mindset Architecture", "Breaking limiting habits and building founder-grade ownership discipline."],
   ["01", "Economics for Leaders", "Macro trends, inflation resilience, and Ethiopian market positioning."],
@@ -984,26 +953,26 @@ const ROADMAP = {
   },
   "2024": {
     year: "2024",
-    title: "Product architecture & institutional design",
-    desc: "Built core venture services, Fromi Sacco's 19 savings and credit products, Business 360 executive curricula, and unified brand identity.",
+    title: "Product development & institutional design",
+    desc: "Core services, Fromi Sacco's 19 savings and credit products, Business 360 executive curricula, and unified brand identity.",
     badge: "Completed"
   },
   "2025": {
-    year: "2025-26",
+    year: "2025",
     title: "Market expansion & multi-sector integration",
-    desc: "Full market rollout across all 10 ventures, strategic institutional alliances, and launch of the 2,500-unit Mobile Gullit Phase 1 CKD assembly pilot in Bole, Addis Ababa.",
+    desc: "Market rollout across all 10 ventures, strategic institutional alliances, and deep integration across finance, agriculture, commerce, logistics, education, and media.",
     badge: "Active Phase"
   },
   "2027": {
     year: "2027",
     title: "Industrial recognition & Phase 2 expansion",
-    desc: "Planned agro-processing scale through Ethiopian Garden, 120,000/yr recurring CKD local assembly capacity, and ISO institutional benchmarking.",
+    desc: "Planned agro-processing scale through Ethiopian Garden, phase two expansion across ventures, and institutional benchmarking.",
     badge: "Upcoming"
   },
   "2030": {
     year: "2030",
     title: "Global market entry across East Africa & MENA",
-    desc: "Targeted regional expansion across East Africa and the Middle East with export-ready Ethiopian brands and international market participation.",
+    desc: "Targeted regional scale across East Africa and the Middle East with export-ready Ethiopian brands and international market participation.",
     badge: "2030 Horizon"
   }
 };
